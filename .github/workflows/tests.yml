@@ -26,29 +26,7 @@ on:
 
 jobs:
   Tests:
-    runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        python-version: ["3.9", "3.12"]
-
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4
-
-      - name: Set up Python ${{ matrix.python-version }}
-        uses: actions/setup-python@v5
-        with:
-          python-version: ${{ matrix.python-version }}
-          cache: pip
-          cache-dependency-path: setup.cfg
-
-      - name: Install dependencies
-        run: |
-          pip install .[all]
-          pip freeze
-
-      - name: Run tests
-        run: ./run-tests.sh
-
-
+    uses: inveniosoftware/workflows/.github/workflows/tests-python.yml@master
+    with:
+      search-service: '[""]'
+      db-service: '[""]'
