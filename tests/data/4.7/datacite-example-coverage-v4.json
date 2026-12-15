@@ -1,0 +1,108 @@
+{
+  "doi": "10.82433/pgk2-ar97",
+  "prefix": "10.82433",
+  "suffix": "pgk2-ar97",
+  "alternateIdentifiers": [
+    {
+      "alternateIdentifierType": "NHDA",
+      "alternateIdentifier": "D0049"
+    },
+    {
+      "alternateIdentifierType": "DANS-KNAW",
+      "alternateIdentifier": "easy-dataset:36690"
+    }
+  ],
+  "creators": [
+    {
+      "name": "European Social Fund/DABURH, Department of History, Leiden University",
+      "nameType": "Organizational",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://ror.org",
+          "nameIdentifier": "https://ror.org/027bh9e22",
+          "nameIdentifierScheme": "ROR"
+        }
+      ],
+      "affiliation": []
+    }
+  ],
+  "titles": [
+    {
+      "lang": "en",
+      "title": "Amsterdam immigrants, 1578-1810"
+    },
+    {
+      "lang": "en",
+      "title": "Simon Hart database",
+      "titleType": "AlternativeTitle"
+    }
+  ],
+  "publisher": {
+    "name": "DANS Data Station Social Sciences and Humanities"
+  },
+  "container": {},
+  "publicationYear": "1995",
+  "subjects": [
+    {
+      "subject": "historical demography"
+    },
+    {
+      "subject": "immigration"
+    },
+    {
+      "subject": "Arts and Humanities"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Data Station Admin",
+      "affiliation": [
+        {
+          "name": "Data Archiving and Networked Services (DANS)",
+          "schemeUri": "https://ror.org/",
+          "affiliationIdentifier": "https://ror.org/008pnp284",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "ContactPerson",
+      "nameIdentifiers": []
+    }
+  ],
+  "dates": [
+    {
+      "date": "1578-01-01/1810-12-31",
+      "dateType": "Coverage"
+    },
+    {
+      "date": "1995-03-01/1995-11-29",
+      "dateType": "Collected"
+    }
+  ],
+  "language": "nl",
+  "types": {
+    "resourceTypeGeneral": "Dataset"
+  },
+  "relatedIdentifiers": [],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "rightsList": [],
+  "descriptions": [
+    {
+      "description": "This dataset contains information about the number and origin of the Amsterdam immigrants in the period 1578-1810. The data are subdivided in total, male and female, per region or place of origin. The dataset is based on lists compiled by the Amsterdam archivist dr. Simon Hart and his colleagues between 1960 and 1979.",
+      "descriptionType": "Abstract"
+    }
+  ],
+  "geoLocations": [
+    {
+      "geoLocationPlace": "Amsterdam",
+      "geoLocationPoint": {
+        "pointLatitude": 52.377956,
+        "pointLongitude": 4.89707
+      }
+    }
+  ],
+  "fundingReferences": [],
+  "url": "https://example.org/",
+  "schemaVersion": "http://datacite.org/schema/kernel-4"
+}

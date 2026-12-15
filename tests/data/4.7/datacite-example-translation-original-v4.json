@@ -1,0 +1,59 @@
+{
+  "doi": "10.82433/pma6-nf93",
+  "prefix": "10.82433",
+  "suffix": "pma6-nf93",
+  "alternateIdentifiers": [],
+  "creators": [
+    {
+      "name": "Green, Simon",
+      "nameType": "Personal",
+      "affiliation": [],
+      "nameIdentifiers": []
+    }
+  ],
+  "titles": [
+    {
+      "lang": "de",
+      "title": "Klimawandel und Anpassungsstrategien"
+    }
+  ],
+  "publisher": {
+    "name": "Institut für Umweltforschung"
+  },
+  "container": {},
+  "publicationYear": "2022",
+  "subjects": [],
+  "contributors": [],
+  "dates": [
+    {
+      "date": "2022-07-07",
+      "dateType": "Issued"
+    }
+  ],
+  "language": "de",
+  "types": {
+    "resourceTypeGeneral": "Report"
+  },
+  "relatedIdentifiers": [
+    {
+      "relationType": "HasTranslation",
+      "relatedIdentifier": "10.82433/45e5-xy14",
+      "relatedIdentifierType": "DOI"
+    }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "rightsList": [],
+  "descriptions": [
+    {
+      "lang": "de",
+      "description": "Dieser Bericht untersucht die Auswirkungen des Klimawandels und erkundet mögliche Anpassungsstrategien. Er befasst sich mit Themen wie extremen Wetterereignissen, Anpassungsmaßnahmen für städtische und ländliche Gebiete und politischen Empfehlungen zur Minderung von Klimarisiken.",
+      "descriptionType": "Abstract"
+    }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "url": "https://example.org",
+  "schemaVersion": "http://datacite.org/schema/kernel-4"
+}

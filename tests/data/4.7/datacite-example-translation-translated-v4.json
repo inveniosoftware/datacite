@@ -1,0 +1,67 @@
+{
+  "doi": "10.82433/45e5-xy14",
+  "prefix": "10.82433",
+  "suffix": "45e5-xy14",
+  "alternateIdentifiers": [],
+  "creators": [
+    {
+      "name": "Green, Simon",
+      "nameType": "Personal",
+      "affiliation": [],
+      "nameIdentifiers": []
+    }
+  ],
+  "titles": [
+    {
+      "lang": "en",
+      "title": "Climate Change and Adaptation Strategies"
+    }
+  ],
+  "publisher": {
+    "name": "Institute for Environmental Research"
+  },
+  "container": {},
+  "publicationYear": "2024",
+  "subjects": [],
+  "contributors": [
+    {
+      "name": "Schneider, Anna",
+      "nameType": "Personal",
+      "contributorType": "Translator",
+      "affiliation": [],
+      "nameIdentifiers": []
+    }
+  ],
+  "dates": [
+    {
+      "date": "2024-09-15",
+      "dateType": "Issued"
+    }
+  ],
+  "language": "en",
+  "types": {
+    "resourceTypeGeneral": "Report"
+  },
+  "relatedIdentifiers": [
+    {
+      "relationType": "IsTranslationOf",
+      "relatedIdentifier": "10.82433/pma6-nf93",
+      "relatedIdentifierType": "DOI"
+    }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "rightsList": [],
+  "descriptions": [
+    {
+      "lang": "en",
+      "description": "This report examines the impacts of climate change and explores potential adaptation strategies. It addresses issues such as extreme weather events, adaptation measures for urban and rural areas, and policy recommendations to mitigate climate risks.",
+      "descriptionType": "Abstract"
+    }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "url": "https://example.org",
+  "schemaVersion": "http://datacite.org/schema/kernel-4"
+}

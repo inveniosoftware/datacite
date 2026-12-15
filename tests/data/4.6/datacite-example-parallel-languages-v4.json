@@ -1,0 +1,63 @@
+{
+  "doi": "10.82433/4r08-sa38",
+  "prefix": "10.82433",
+  "suffix": "4r08-sa38",
+  "alternateIdentifiers": [],
+  "creators": [
+    {
+      "name": "Global Seismology Research Center",
+      "nameType": "Organizational",
+      "affiliation": [],
+      "nameIdentifiers": []
+    }
+  ],
+  "titles": [
+    {
+      "lang": "en",
+      "title": "Seismometer User Manual"
+    },
+    {
+      "lang": "fr",
+      "title": "Manuel d'utilisation du sismomètre"
+    }
+  ],
+  "publisher": {
+    "name": "Global Seismology Research Center"
+  },
+  "container": {},
+  "publicationYear": "2023",
+  "subjects": [],
+  "contributors": [],
+  "dates": [
+    {
+      "date": "2023",
+      "dateType": "Issued"
+    }
+  ],
+  "language": "mul",
+  "types": {
+    "resourceType": "Manual",
+    "resourceTypeGeneral": "Other"
+  },
+  "relatedIdentifiers": [],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "rightsList": [],
+  "descriptions": [
+    {
+      "lang": "en",
+      "description": "This manual provides comprehensive instructions on the installation, calibration, and maintenance of the Global Seismology Research Center's seismometer models.",
+      "descriptionType": "Abstract"
+    },
+    {
+      "lang": "fr",
+      "description": "Ce manuel fournit des instructions complètes pour l'installation, l'étalonnage et l'entretien des modèles de sismomètres du Centre de recherche sismologique mondial.",
+      "descriptionType": "Abstract"
+    }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [],
+  "url": "https://example.org",
+  "schemaVersion": "http://datacite.org/schema/kernel-4"
+}

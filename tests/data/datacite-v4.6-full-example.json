@@ -1,0 +1,981 @@
+{
+  "doi": "10.82433/b09z-4k37",
+  "prefix": "10.82433",
+  "suffix": "b09z-4k37",
+  "alternateIdentifiers": [
+    {
+      "alternateIdentifierType": "Local accession number",
+      "alternateIdentifier": "12345"
+    }
+  ],
+  "creators": [
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "ExampleOrganization",
+      "nameType": "Organizational",
+      "affiliation": [],
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://ror.org",
+          "nameIdentifier": "https://ror.org/04wxnsj81",
+          "nameIdentifierScheme": "ROR"
+        }
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "lang": "en",
+      "title": "Example Title"
+    },
+    {
+      "lang": "en",
+      "title": "Example Subtitle",
+      "titleType": "Subtitle"
+    },
+    {
+      "lang": "fr",
+      "title": "Example TranslatedTitle",
+      "titleType": "TranslatedTitle"
+    },
+    {
+      "lang": "en",
+      "title": "Example AlternativeTitle",
+      "titleType": "AlternativeTitle"
+    }
+  ],
+  "publisher": {
+    "lang": "en",
+    "name": "Example Publisher",
+    "schemeUri": "https://ror.org/",
+    "publisherIdentifier": "https://ror.org/04z8jg394",
+    "publisherIdentifierScheme": "ROR"
+  },
+  "container": {
+    "type": "DataRepository",
+    "identifier": "12082125",
+    "identifierType": "PMID",
+    "title": "Example SeriesInformation"
+  },
+  "publicationYear": "2024",
+  "subjects": [
+    {
+      "subject": "FOS: Computer and information sciences",
+      "valueUri": "http://www.oecd.org/science/inno/38235147.pdf",
+      "schemeUri": "http://www.oecd.org/science/inno",
+      "subjectScheme": "Fields of Science and Technology (FOS)"
+    },
+    {
+      "subject": "FOS: Computer and information sciences",
+      "schemeUri": "http://www.oecd.org/science/inno/38235147.pdf",
+      "subjectScheme": "Fields of Science and Technology (FOS)"
+    },
+    {
+      "subject": "Digital curation and preservation",
+      "schemeUri": "https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc",
+      "subjectScheme": "Australian and New Zealand Standard Research Classification (ANZSRC), 2020",
+      "classificationCode": "461001"
+    },
+    {
+      "subject": "Example Subject"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "ContactPerson",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "DataCollector",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "DataCurator",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "DataManager",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "ExampleOrganization",
+      "nameType": "Organizational",
+      "affiliation": [],
+      "contributorType": "Distributor",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://ror.org",
+          "nameIdentifier": "https://ror.org/03yrm5c26",
+          "nameIdentifierScheme": "ROR"
+        }
+      ]
+    },
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "Editor",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "ExampleOrganization",
+      "nameType": "Organizational",
+      "affiliation": [],
+      "contributorType": "HostingInstitution",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://ror.org",
+          "nameIdentifier": "https://ror.org/03yrm5c26",
+          "nameIdentifierScheme": "ROR"
+        }
+      ]
+    },
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "Producer",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "ProjectLeader",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "ProjectManager",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "ProjectMember",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "DataCite",
+      "nameType": "Organizational",
+      "affiliation": [],
+      "contributorType": "RegistrationAgency",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://ror.org",
+          "nameIdentifier": "https://ror.org/04wxnsj81",
+          "nameIdentifierScheme": "ROR"
+        }
+      ]
+    },
+    {
+      "name": "International DOI Foundation",
+      "nameType": "Organizational",
+      "affiliation": [],
+      "contributorType": "RegistrationAuthority",
+      "nameIdentifiers": []
+    },
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "RelatedPerson",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "Researcher",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "ExampleContributor",
+      "affiliation": [
+        {
+          "name": "ExampleOrganization",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/03yrm5c26",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "ResearchGroup",
+      "nameIdentifiers": []
+    },
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "RightsHolder",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "ExampleContributor",
+      "affiliation": [
+        {
+          "name": "https://ror.org/03yrm5c26",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/03yrm5c26",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "Sponsor",
+      "nameIdentifiers": []
+    },
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "Supervisor",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "Translator",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "ExampleOrganization",
+      "nameType": "Organizational",
+      "affiliation": [],
+      "contributorType": "WorkPackageLeader",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://ror.org",
+          "nameIdentifier": "https://ror.org/03yrm5c26",
+          "nameIdentifierScheme": "ROR"
+        }
+      ]
+    },
+    {
+      "name": "ExampleFamilyName, ExampleGivenName",
+      "nameType": "Personal",
+      "givenName": "ExampleGivenName",
+      "familyName": "ExampleFamilyName",
+      "affiliation": [
+        {
+          "name": "ExampleAffiliation",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/04wxnsj81",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "Other",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0001-5727-2427",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "date": "2024-01-01",
+      "dateType": "Accepted"
+    },
+    {
+      "date": "2024-01-01",
+      "dateType": "Available"
+    },
+    {
+      "date": "2024-01-01",
+      "dateType": "Copyrighted"
+    },
+    {
+      "date": "2024-01-01/2024-12-31",
+      "dateType": "Collected"
+    },
+    {
+      "date": "2024-01-01/2024-12-31",
+      "dateType": "Coverage"
+    },
+    {
+      "date": "2024-01-01",
+      "dateType": "Created"
+    },
+    {
+      "date": "2024-01-01",
+      "dateType": "Issued"
+    },
+    {
+      "date": "2024-01-01",
+      "dateType": "Submitted"
+    },
+    {
+      "date": "2024-01-01",
+      "dateType": "Updated"
+    },
+    {
+      "date": "2024-01-01",
+      "dateType": "Valid"
+    },
+    {
+      "date": "2024-01-01",
+      "dateType": "Withdrawn"
+    },
+    {
+      "date": "2024-01-01",
+      "dateType": "Other",
+      "dateInformation": "ExampleDateInformation"
+    }
+  ],
+  "language": "en",
+  "types": {
+    "resourceType": "Example ResourceType",
+    "resourceTypeGeneral": "Dataset"
+  },
+  "relatedIdentifiers": [
+    {
+      "relationType": "IsCitedBy",
+      "relatedIdentifier": "ark:/13030/tqb3kh97gh8w",
+      "resourceTypeGeneral": "Audiovisual",
+      "relatedIdentifierType": "ARK"
+    },
+    {
+      "relationType": "Cites",
+      "relatedIdentifier": "arXiv:0706.0001",
+      "resourceTypeGeneral": "Award",
+      "relatedIdentifierType": "arXiv"
+    },
+    {
+      "relationType": "IsSupplementTo",
+      "relatedIdentifier": "2018AGUFM.A24K..07S",
+      "resourceTypeGeneral": "Book",
+      "relatedIdentifierType": "bibcode"
+    },
+    {
+      "relationType": "IsSupplementedBy",
+      "relatedIdentifier": "31253.11.sciencedb.13238",
+      "resourceTypeGeneral": "BookChapter",
+      "relatedIdentifierType": "CSTR"
+    },
+    {
+      "relationType": "IsContinuedBy",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Collection",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Continues",
+      "relatedIdentifier": "9783468111242",
+      "resourceTypeGeneral": "ComputationalNotebook",
+      "relatedIdentifierType": "EAN13"
+    },
+    {
+      "relationType": "Describes",
+      "relatedIdentifier": "1562-6865",
+      "resourceTypeGeneral": "ConferencePaper",
+      "relatedIdentifierType": "EISSN"
+    },
+    {
+      "relationType": "IsDescribedBy",
+      "relatedIdentifier": "10013/epic.10033",
+      "resourceTypeGeneral": "ConferenceProceeding",
+      "relatedIdentifierType": "Handle"
+    },
+    {
+      "relationType": "HasMetadata",
+      "relatedIdentifier": "IECUR0097",
+      "resourceTypeGeneral": "DataPaper",
+      "relatedIdentifierType": "IGSN"
+    },
+    {
+      "relationType": "IsMetadataFor",
+      "relatedIdentifier": "978-3-905673-82-1",
+      "resourceTypeGeneral": "Dataset",
+      "relatedIdentifierType": "ISBN"
+    },
+    {
+      "relationType": "HasVersion",
+      "relatedIdentifier": "0077-5606",
+      "resourceTypeGeneral": "Dissertation",
+      "relatedIdentifierType": "ISSN"
+    },
+    {
+      "relationType": "IsVersionOf",
+      "relatedIdentifier": "0A9 2002 12B4A105 7",
+      "resourceTypeGeneral": "Event",
+      "relatedIdentifierType": "ISTC"
+    },
+    {
+      "relationType": "IsNewVersionOf",
+      "relatedIdentifier": "1188-1534",
+      "resourceTypeGeneral": "Image",
+      "relatedIdentifierType": "LISSN"
+    },
+    {
+      "relationType": "IsPreviousVersionOf",
+      "relatedIdentifier": "urn:lsid:ubio.org:namebank:11815",
+      "resourceTypeGeneral": "Instrument",
+      "relatedIdentifierType": "LSID"
+    },
+    {
+      "relationType": "IsPartOf",
+      "relatedIdentifier": "12082125",
+      "resourceTypeGeneral": "InteractiveResource",
+      "relatedIdentifierType": "PMID"
+    },
+    {
+      "relationType": "HasPart",
+      "relatedIdentifier": "http://purl.oclc.org/foo/bar",
+      "resourceTypeGeneral": "Journal",
+      "relatedIdentifierType": "PURL"
+    },
+    {
+      "relationType": "IsPartOf",
+      "relatedIdentifier": "https://raid.org/10.26259/5c43ca8f",
+      "resourceTypeGeneral": "Project",
+      "relatedIdentifierType": "RAiD"
+    },
+    {
+      "relationType": "IsPublishedIn",
+      "relatedIdentifier": "RRID:SCR_014641",
+      "resourceTypeGeneral": "Model",
+      "relatedIdentifierType": "RRID"
+    },
+    {
+      "relationType": "IsReferencedBy",
+      "relatedIdentifier": "swh:1:cnt:94a9ed024d3859793618152ea559a168bbcbb5e2",
+      "resourceTypeGeneral": "Software",
+      "relatedIdentifierType": "SWHID"
+    },
+    {
+      "relationType": "IsReferencedBy",
+      "relatedIdentifier": "123456789999",
+      "resourceTypeGeneral": "OutputManagementPlan",
+      "relatedIdentifierType": "UPC"
+    },
+    {
+      "relationType": "References",
+      "relatedIdentifier": "http://www.heatflow.und.edu/index2.html",
+      "resourceTypeGeneral": "PeerReview",
+      "relatedIdentifierType": "URL"
+    },
+    {
+      "relationType": "IsDocumentedBy",
+      "relatedIdentifier": "urn:nbn:de:101:1-201102033592",
+      "resourceTypeGeneral": "PhysicalObject",
+      "relatedIdentifierType": "URN"
+    },
+    {
+      "relationType": "Documents",
+      "relatedIdentifier": "https://w3id.org/games/spec/coil#Coil_Bomb_Die_Of_Age",
+      "resourceTypeGeneral": "Preprint",
+      "relatedIdentifierType": "w3id"
+    },
+    {
+      "relationType": "IsCompiledBy",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Poster",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Compiles",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Presentation",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "IsVariantFormOf",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "JournalArticle",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "IsOriginalFormOf",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Report",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "IsIdenticalTo",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Service",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "IsReviewedBy",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Sound",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Reviews",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Standard",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "IsDerivedFrom",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "StudyRegistration",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "IsSourceOf",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Text",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "IsRequiredBy",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Workflow",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Requires",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Other",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Obsoletes",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Other",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "IsObsoletedBy",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Other",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Collects",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Other",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "IsCollectedBy",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Other",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "HasTranslation",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Other",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "IsTranslationOf",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Other",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "Other",
+      "relatedIdentifier": "10.1016/j.epsl.2011.11.037",
+      "resourceTypeGeneral": "Other",
+      "relatedIdentifierType": "DOI",
+      "relationTypeInformation": "Example relationTypeInformation"
+    }
+  ],
+  "relatedItems": [
+    {
+      "issue": "2",
+      "number": "1",
+      "titles": [
+        {
+          "title": "Example RelatedItem Title"
+        },
+        {
+          "title": "Example RelatedItem TranslatedTitle",
+          "titleType": "TranslatedTitle"
+        }
+      ],
+      "volume": "1",
+      "edition": "Example RelatedItem Edition",
+      "creators": [
+        {
+          "name": "ExampleFamilyName, ExampleGivenName",
+          "nameType": "Personal",
+          "givenName": "ExampleGivenName",
+          "familyName": "ExampleFamilyName"
+        }
+      ],
+      "lastPage": "100",
+      "firstPage": "1",
+      "publisher": "Example RelatedItem Publisher",
+      "numberType": "Other",
+      "contributors": [
+        {
+          "name": "ExampleFamilyName, ExampleGivenName",
+          "nameType": "Personal",
+          "givenName": "ExampleGivenName",
+          "familyName": "ExampleFamilyName",
+          "contributorType": "Other"
+        }
+      ],
+      "relationType": "Cites",
+      "publicationYear": "1990",
+      "relatedItemType": "Text",
+      "relatedItemIdentifier": {
+        "relatedItemIdentifier": "1234-5678",
+        "relatedItemIdentifierType": "ISSN"
+      },
+      "relationTypeInformation": "Example relationTypeInformation"
+    }
+  ],
+  "sizes": [
+    "1 MB",
+    "90 pages"
+  ],
+  "formats": [
+    "application/xml",
+    "text/plain"
+  ],
+  "version": "1",
+  "rightsList": [
+    {
+      "lang": "en",
+      "rights": "Creative Commons Attribution 4.0 International",
+      "rightsUri": "https://creativecommons.org/licenses/by/4.0/legalcode",
+      "schemeUri": "https://spdx.org/licenses/",
+      "rightsIdentifier": "cc-by-4.0",
+      "rightsIdentifierScheme": "SPDX"
+    }
+  ],
+  "descriptions": [
+    {
+      "lang": "en",
+      "description": "Example Abstract",
+      "descriptionType": "Abstract"
+    },
+    {
+      "lang": "en",
+      "description": "Example Methods",
+      "descriptionType": "Methods"
+    },
+    {
+      "lang": "en",
+      "description": "Example SeriesInformation",
+      "descriptionType": "SeriesInformation"
+    },
+    {
+      "lang": "en",
+      "description": "Example TableOfContents",
+      "descriptionType": "TableOfContents"
+    },
+    {
+      "lang": "en",
+      "description": "Example TechnicalInfo",
+      "descriptionType": "TechnicalInfo"
+    },
+    {
+      "lang": "en",
+      "description": "Example Other",
+      "descriptionType": "Other"
+    }
+  ],
+  "geoLocations": [
+    {
+      "geoLocationBox": {
+        "eastBoundLongitude": -123.02,
+        "northBoundLatitude": 49.315,
+        "southBoundLatitude": 49.195,
+        "westBoundLongitude": -123.27
+      },
+      "geoLocationPlace": "Vancouver, British Columbia, Canada",
+      "geoLocationPoint": {
+        "pointLatitude": 49.2827,
+        "pointLongitude": -123.1207
+      },
+      "geoLocationPolygon": [
+        {
+          "polygonPoint": {
+            "pointLatitude": 41.991,
+            "pointLongitude": -71.032
+          }
+        },
+        {
+          "polygonPoint": {
+            "pointLatitude": 42.893,
+            "pointLongitude": -69.622
+          }
+        },
+        {
+          "polygonPoint": {
+            "pointLatitude": 41.991,
+            "pointLongitude": -68.211
+          }
+        },
+        {
+          "polygonPoint": {
+            "pointLatitude": 41.09,
+            "pointLongitude": -69.622
+          }
+        },
+        {
+          "polygonPoint": {
+            "pointLatitude": 41.991,
+            "pointLongitude": -71.032
+          }
+        }
+      ]
+    }
+  ],
+  "fundingReferences": [
+    {
+      "awardUri": "https://example.com/example-award-uri",
+      "awardTitle": "Example AwardTitle",
+      "funderName": "Example Funder",
+      "awardNumber": "12345",
+      "funderIdentifier": "https://doi.org/10.13039/501100000780",
+      "funderIdentifierType": "Crossref Funder ID"
+    }
+  ],
+  "url": "https://example.com/",
+  "schemaVersion": "http://datacite.org/schema/kernel-4"
+}
