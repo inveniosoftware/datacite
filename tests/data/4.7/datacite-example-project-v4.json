@@ -1,0 +1,266 @@
+{
+  "doi": "10.82433/84dj-am41",
+  "prefix": "10.82433",
+  "suffix": "84dj-am41",
+  "alternateIdentifiers": [],
+  "creators": [
+    {
+      "name": "Habermann, Ted",
+      "nameType": "Personal",
+      "givenName": "Ted",
+      "familyName": "Habermann",
+      "affiliation": [
+        {
+          "name": "Metadata Game Changers (United States)",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/05bp8ka05",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0003-3585-6733",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    }
+  ],
+  "titles": [
+    {
+      "lang": "en",
+      "title": "EAGER: INFORMATE: Improving networks for organizational repositories through metadata augmentation, transformation and evolution"
+    },
+    {
+      "lang": "en",
+      "title": "INFORMATE",
+      "titleType": "AlternativeTitle"
+    }
+  ],
+  "publisher": {
+    "name": "Metadata Game Changers (United States)",
+    "schemeUri": "https://ror.org",
+    "publisherIdentifier": "https://ror.org/05bp8ka05",
+    "publisherIdentifierScheme": "ROR"
+  },
+  "container": {},
+  "publicationYear": "2023",
+  "subjects": [
+    {
+      "subject": "informate"
+    },
+    {
+      "subject": "CHORUS"
+    },
+    {
+      "subject": "global research infrastructure"
+    },
+    {
+      "lang": "en",
+      "subject": "Information systems not elsewhere classified",
+      "schemeUri": "https://www.abs.gov.au/statistics/classifications/australian-and-new-zealand-standard-research-classification-anzsrc",
+      "subjectScheme": "ANZSRC Fields of Research",
+      "classificationCode": "460999"
+    }
+  ],
+  "contributors": [
+    {
+      "name": "Jones, Jamaica",
+      "nameType": "Personal",
+      "givenName": "Jamaica",
+      "familyName": "Jones",
+      "affiliation": [
+        {
+          "name": "University of Pittsburgh",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/01an3r305",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "ProjectMember",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0002-1969-2508",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "Habermann, Ted",
+      "nameType": "Personal",
+      "givenName": "Ted",
+      "familyName": "Habermann",
+      "affiliation": [
+        {
+          "name": "Metadata Game Changers (United States)",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/05bp8ka05",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "ProjectLeader",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0003-3585-6733",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "Habermann, Ted",
+      "nameType": "Personal",
+      "givenName": "Ted",
+      "familyName": "Habermann",
+      "affiliation": [
+        {
+          "name": "Metadata Game Changers (United States)",
+          "schemeUri": "https://ror.org",
+          "affiliationIdentifier": "https://ror.org/05bp8ka05",
+          "affiliationIdentifierScheme": "ROR"
+        }
+      ],
+      "contributorType": "ContactPerson",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0003-3585-6733",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "Ratner, Howard",
+      "nameType": "Personal",
+      "givenName": "Howard",
+      "familyName": "Ratner",
+      "affiliation": [
+        {
+          "name": "CHORUS"
+        }
+      ],
+      "contributorType": "ProjectMember",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifier": "https://orcid.org/0000-0002-2123-6317",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    },
+    {
+      "name": "Packer, Tara",
+      "nameType": "Personal",
+      "givenName": "Tara",
+      "familyName": "Packer",
+      "affiliation": [
+        {
+          "name": "CHORUS"
+        }
+      ],
+      "contributorType": "ProjectMember",
+      "nameIdentifiers": [
+        {
+          "schemeUri": "https://orcid.org",
+          "nameIdentifierScheme": "ORCID"
+        }
+      ]
+    }
+  ],
+  "dates": [
+    {
+      "date": "2023-08-15/2024-12-31",
+      "dateType": "Coverage"
+    },
+    {
+      "date": "2023",
+      "dateType": "Issued"
+    }
+  ],
+  "types": {
+    "resourceType": "Collaboration",
+    "resourceTypeGeneral": "Project"
+  },
+  "relatedIdentifiers": [
+    {
+      "relationType": "HasPart",
+      "relatedIdentifier": "10.6084/m9.figshare.25139354.v1",
+      "resourceTypeGeneral": "ConferencePaper",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "HasPart",
+      "relatedIdentifier": "10.59350/77zs1-hz764",
+      "resourceTypeGeneral": "Text",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "HasPart",
+      "relatedIdentifier": "10.59350/cnkm2-18f84",
+      "resourceTypeGeneral": "Text",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "HasPart",
+      "relatedIdentifier": "10.59350/ksgzn-a6w37",
+      "resourceTypeGeneral": "Text",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "HasPart",
+      "relatedIdentifier": "10.59350/yqkat-59f79",
+      "resourceTypeGeneral": "Text",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "HasPart",
+      "relatedIdentifier": "10.54900/vnevh-vaw22",
+      "resourceTypeGeneral": "Text",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "HasPart",
+      "relatedIdentifier": "10.54900/08pke-hyy45",
+      "resourceTypeGeneral": "Text",
+      "relatedIdentifierType": "DOI"
+    },
+    {
+      "relationType": "HasPart",
+      "relatedIdentifier": "https://www.youtube.com/watch?v=bsDzsxJPHrI",
+      "resourceTypeGeneral": "Audiovisual",
+      "relatedIdentifierType": "URL"
+    },
+    {
+      "relationType": "HasPart",
+      "relatedIdentifier": "10.17605/osf.io/cyabt",
+      "resourceTypeGeneral": "ConferencePaper",
+      "relatedIdentifierType": "DOI"
+    }
+  ],
+  "relatedItems": [],
+  "sizes": [],
+  "formats": [],
+  "rightsList": [],
+  "descriptions": [
+    {
+      "lang": "en",
+      "description": "The Global Research Infrastructure (GRI) is made up of the repositories and organizations that provide persistent identifiers (PIDs) and detailed metadata about many kinds of research objects: preprints, published papers, datasets, dissertations, proposals, reviews, … and connect these objects to funders, research institutions, researchers, and one another using PIDs. Together, this infrastructure currently contains millions of objects and is growing rapidly in almost every possible direction. How can this infrastructure increase understanding of the myriad contributions made to global knowledge by funders like the National Science Foundation and other federal agencies? How can we use this infrastructure to increase understanding of connections across the U.S. and global research landscape? How can this infrastructure be used to increase completeness, consistency, and connectivity within agency repositories and search tools? These are the kinds of questions we will explore in this project.",
+      "descriptionType": "Abstract"
+    }
+  ],
+  "geoLocations": [],
+  "fundingReferences": [
+    {
+      "awardUri": "https://www.nsf.gov/awardsearch/showAward?AWD_ID=2334426",
+      "schemeUri": "https://ror.org",
+      "awardTitle": "EAGER: INFORMATE: Improving networks for organizational repositories through metadata augmentation, transformation and evolution",
+      "funderName": "U.S. National Science Foundation",
+      "awardNumber": "2334426",
+      "funderIdentifier": "https://ror.org/021nxhr62",
+      "funderIdentifierType": "ROR"
+    }
+  ],
+  "url": "https://example.org/",
+  "schemaVersion": "http://datacite.org/schema/kernel-4"
+}
